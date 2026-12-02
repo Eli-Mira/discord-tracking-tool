@@ -1,0 +1,6 @@
+recon-out/
+recon
+vendor/
+.env
+.DS_Store
+*.log
